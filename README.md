@@ -65,6 +65,3 @@ python test.py --weights runs/scanet/latest.pth --input dataset/Rain100L/input -
 For images without references, use `--unpaired --input PATH --weights CHECKPOINT` to report NIQE. The computational cost is estimated with THOP; unsupported operations may be omitted. Runtime depends on the hardware and evaluation setup.
 
 Restored images are saved as PNG files under `results/scanet` by default. Use `--output PATH` to select another output directory. Existing output files are not overwritten.
-
-SCANet is the current main implementation; SCANet2 is an alternative variant. Alignment with the final paper architecture and pretrained weights requires verification before comparing reproduction results.
-
