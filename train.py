@@ -143,8 +143,7 @@ def main():
     if args.resume:
         with open(args.resume, 'rb') as f:
             ckpt = torch.load(f, map_location='cpu')
-        saved_model = {'rtlformer': 'scanet', 'rtl2': 'scanet2'}.get(ckpt['model_name'], ckpt['model_name'])
-        if saved_model != args.model or ckpt['total_epochs'] != args.epochs:
+        if ckpt['model_name'] != args.model or ckpt['total_epochs'] != args.epochs:
             raise ValueError('Resume requires the same --model and --epochs as the saved run')
         model.load_state_dict(ckpt['model']); optimizer.load_state_dict(ckpt['optimizer']); scheduler.load_state_dict(ckpt['scheduler'])
         start, best = ckpt['epoch'], ckpt['best_psnr']
