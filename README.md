@@ -42,10 +42,22 @@ dataset/
 
 | Dataset | Purpose | Download |
 | --- | --- | --- |
-| Rain13K | Training | [MPRNet training data](https://drive.google.com/drive/folders/1Hnnlc5kI0v9_BtfMytC2LR5VpLAFZtVe?usp=sharing) / [mirror](https://huggingface.co/datasets/dronefreak/Rain13K) |
-| Rain100H, Rain100L, Test100, Test1200, Test2800 | Paired evaluation | [MPRNet test data](https://drive.google.com/drive/folders/1PDWggNh8ylevFmrjo-JEvlmqsDlWWvZs?usp=sharing) / [mirror](https://huggingface.co/datasets/dronefreak/Rain13K) |
-| Outdoor-Rain | Training and Test1 evaluation | [Original project](https://github.com/liruoteng/HeavyRainRemoval) / [Test1 mirror](https://huggingface.co/datasets/lime-j/AllWeather) |
-| Real300 | Real-world evaluation | [LPNet dataset](https://xueyangfu.github.io/projects/LPNet.html) |
+| Rain13K | Training | [Training ZIP](https://drive.usercontent.google.com/download?id=1nnnC4ympoh37OxxdxAJQl72t-iKo5nde&export=download&confirm=t) / [file directory](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/train) |
+| Rain100H | Paired evaluation | [File directory](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test/Rain100H) |
+| Rain100L | Paired evaluation | [File directory](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test/Rain100L) |
+| Test100, Test1200, Test2800 | Paired evaluation | [File directories](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test) |
+| Outdoor-Rain | Training | [Original training data ZIP](https://www.dropbox.com/scl/fo/3c7wutxxmnvd4pwyiwvk8/AM3FAJcvKImc-rgaRUBhr5Q?rlkey=16vbvckaeg9wwk20fww8s9ubd&dl=1) |
+| Outdoor-Rain Test1 | Paired evaluation | [Test1 ZIP](https://huggingface.co/datasets/lime-j/AllWeather/resolve/main/test/Outdoor-Rain-Test1.zip?download=true) |
+| Real300 | Real-world evaluation | [Real300 ZIP](https://xueyangfu.github.io/paper/2019/tnnls/dataset.zip) |
+
+The Rain13K ZIP is a third-party archive; the Rain100 and Test directories contain individual files. To download the Hugging Face files in bulk:
+
+```bash
+pip install -U huggingface_hub
+hf download dronefreak/Rain13K --repo-type dataset --include 'train/**' 'test/**' --local-dir dataset/Rain13K
+```
+
+The available Rain13K mirror contains 13,711 training pairs, whereas the manuscript states 13,712. Verify the dataset version before comparing results. The original Outdoor-Rain training data overlaps with Test1; remove overlapping samples and check scene-level splits before using Test1 for independent evaluation.
 
 
 ## Training
