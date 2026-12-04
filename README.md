@@ -42,13 +42,13 @@ dataset/
 
 | Dataset | Purpose | Download |
 | --- | --- | --- |
-| Rain13K | Training | [Training ZIP](https://drive.usercontent.google.com/download?id=1nnnC4ympoh37OxxdxAJQl72t-iKo5nde&export=download&confirm=t) / [file directory](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/train) |
-| Rain100H | Paired evaluation | [File directory](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test/Rain100H) |
-| Rain100L | Paired evaluation | [File directory](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test/Rain100L) |
-| Test100, Test1200, Test2800 | Paired evaluation | [File directories](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test) |
-| Outdoor-Rain | Training | [Original training data ZIP](https://www.dropbox.com/scl/fo/3c7wutxxmnvd4pwyiwvk8/AM3FAJcvKImc-rgaRUBhr5Q?rlkey=16vbvckaeg9wwk20fww8s9ubd&dl=1) |
-| Outdoor-Rain Test1 | Paired evaluation | [Test1 ZIP](https://huggingface.co/datasets/lime-j/AllWeather/resolve/main/test/Outdoor-Rain-Test1.zip?download=true) |
-| Real300 | Real-world evaluation | [Real300 ZIP](https://xueyangfu.github.io/paper/2019/tnnls/dataset.zip) |
+| Rain13K | Training | [Download ZIP](https://drive.usercontent.google.com/download?id=1nnnC4ympoh37OxxdxAJQl72t-iKo5nde&export=download&confirm=t) · [Browse files](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/train) |
+| Rain100H | Paired evaluation | [Browse files](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test/Rain100H) |
+| Rain100L | Paired evaluation | [Browse files](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test/Rain100L) |
+| Test100, Test1200, Test2800 | Paired evaluation | [Browse files](https://huggingface.co/datasets/dronefreak/Rain13K/tree/main/test) |
+| Outdoor-Rain | Training | [Download ZIP](https://www.dropbox.com/scl/fo/3c7wutxxmnvd4pwyiwvk8/AM3FAJcvKImc-rgaRUBhr5Q?rlkey=16vbvckaeg9wwk20fww8s9ubd&dl=1) |
+| Outdoor-Rain Test1 | Paired evaluation | [Download ZIP](https://huggingface.co/datasets/lime-j/AllWeather/resolve/main/test/Outdoor-Rain-Test1.zip?download=true) |
+| Real300 | Real-world evaluation | [Download ZIP](https://xueyangfu.github.io/paper/2019/tnnls/dataset.zip) |
 
 The Rain13K ZIP is a third-party archive; the Rain100 and Test directories contain individual files. To download the Hugging Face files in bulk:
 
